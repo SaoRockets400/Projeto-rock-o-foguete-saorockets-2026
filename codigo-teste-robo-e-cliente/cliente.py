@@ -23,13 +23,21 @@ def conectar():
 
 #Espera o servidor mandar 1
 def esperar_inicio():
+    def esperar_inicio():
+
     while True:
-        mensagem = cliente.recv(1024).decode()
 
-        if mensagem == "1":
-            print("Servidor autorizou iniciar.")
+        try:
 
-            return True
+            resposta = cliente.recv(1024).decode()
+
+            return resposta
+
+        except Exception:
+
+            print("Servidor indisponível.")
+
+            conectar()
 
 #Retorna ao servidor em json informacoes
 def enviar_dados(cor, objeto, confianca, caminho):
@@ -44,32 +52,42 @@ def enviar_dados(cor, objeto, confianca, caminho):
         "tamanho": tamanho
     }
 
-    cliente.send(json.dumps(dados).encode())
+    while True:
 
-    resposta = cliente.recv(1024).decode()
+        try:
 
-    if resposta != "OK":
-        return False
+            cliente.send(dados.encode())
 
-    return True
+            return
+
+        except Exception:
+
+            print("Servidor indisponível.")
+
+            conectar()
 
 #Enviar imagem
 def enviar_imagem(caminho):
-    with open(caminho, "rb") as arquivo:
-        while True:
-            bloco = arquivo.read(512)
 
-            if not bloco:
-                break
+    while True:
 
-            enviado = 0
+        try:
 
-            while enviado < len(bloco):
-                try:
-                    quantidade = cliente.send(bloco[enviado:])
-                    enviado += quantidade
+            with open(caminho, "rb") as f:
 
-                except BlockingIOError:
-                    sleep(0.01)
+                while True:
 
-    print("Imagem enviada.")
+                    bloco = f.read(4096)
+
+                    if not bloco:
+                        break
+
+                    cliente.send(bloco)
+
+            return
+
+        except Exception:
+
+            print("Servidor indisponível.")
+
+            conectar()

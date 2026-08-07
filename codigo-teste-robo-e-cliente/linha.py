@@ -28,8 +28,7 @@ def ler_linha():
     global ultimo_sensor
     
     sensores = ler_sensores()
-    
-    s5, s4, s3, s2, s1 = sensores 
+    s5, s4, s3, s2, s1 = sensores # Ordem invertida
     
     # Se os sensores das pontas e o do meio virem preto ao mesmo tempo
     # (Pode ser ajustado para exigir que os 5 leiam 0, dependendo da grossura da fita)

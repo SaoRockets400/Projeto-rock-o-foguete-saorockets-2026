@@ -32,20 +32,23 @@ while True:
             print("Marcação detectada! Parando para análise.")
             break # Sai do laço interno de navegação
 
-        elif estado == "centro":
+        # ==========================
+        # Seguidor de linha normal
+        # ==========================
+        if estado == "centro":
             frente()
-            
+
         elif estado == "esquerda":
-            correcao_fina_esquerda()
-            
+            correcao_fina_esquerda() # Correção sutil
+
         elif estado == "direita":
-            correcao_fina_direita()
-            
+            correcao_fina_direita() # Correção sutil
+
         elif estado == "extrema_esquerda":
-            giro_esquerdo()
-            
+            giro_esquerdo() # Correção agressiva (função que criamos anteriormente)
+
         elif estado == "extrema_direita":
-            giro_direito()
+            giro_direito() # Correção agressiva
 
         elif estado == "sem_linha":
             ultimo = retornar_ultimo_sensor()
