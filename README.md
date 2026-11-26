@@ -1,100 +1,165 @@
-<div align="center">
+ <div align="center">
 
-# ⚙️ SESI Robotics Team
+# 🚀 SÃO ROCKETS
 
-### *Engineering the Future Through Robotics, Innovation & Impact.*
+### *Engineering, Robotics & Innovation.*
 
-<img src="https://i.imgur.com/SEU_BANNER.gif" width="100%">
-
-</div>
-
----
-
-<div align="center">
-
-![Status](https://img.shields.io/badge/STATUS-ACTIVE-success?style=for-the-badge)
-![FRC](https://img.shields.io/badge/FRC-COMPETITOR-red?style=for-the-badge)
-![FTC](https://img.shields.io/badge/FTC-COMPETITOR-blue?style=for-the-badge)
-![OBR](https://img.shields.io/badge/OBR-BRAZIL-green?style=for-the-badge)
-![Innovation](https://img.shields.io/badge/FOCUS-INNOVATION-purple?style=for-the-badge)
-![Open Source](https://img.shields.io/badge/Open%20Source-Projects-black?style=for-the-badge)
+**SESI São Roque | São Paulo, Brasil**
 
 </div>
 
 ---
 
-# 🚀 Sobre Nós
+# 🤖 Sobre Nós
 
-Somos uma equipe de robótica do **SESI**, formada por estudantes apaixonados por engenharia, tecnologia e inovação.
+Somos a **São Rockets**, equipe de robótica do SESI São Roque, formada por estudantes apaixonados por tecnologia, engenharia, programação e inovação.
 
-Participamos de competições nacionais e internacionais como:
+Participamos de competições que desafiam nossas habilidades de criação, resolução de problemas, trabalho em equipe e desenvolvimento de soluções tecnológicas.
 
-- 🏆 FIRST Robotics Competition (FRC)
-- 🤖 FIRST Tech Challenge (FTC)
-- 🇧🇷 Olimpíada Brasileira de Robótica (OBR)
+Nossa trajetória é construída por meio de aprendizado contínuo, experimentação e colaboração, buscando transformar ideias em projetos que gerem conhecimento e impacto positivo.
 
-Nossa equipe atua no desenvolvimento de soluções avançadas envolvendo:
+Participamos de duas importantes competições de robótica:
 
-- Sistemas embarcados
-- Inteligência artificial
-- Visão computacional
-- CAD e manufatura
-- Automação
-- Estratégia competitiva
-- Projetos sociais e educacionais
+- 🤖 **OBR — Olimpíada Brasileira de Robótica**
+- 🏆 **FLL — FIRST LEGO League**
+
+Aqui compartilhamos nossos projetos, códigos, pesquisas e o processo de desenvolvimento das nossas soluções.
 
 ---
 
-# 🌌 Missão
+# 🌌 Nossa Missão
 
-Desenvolver talentos capazes de transformar tecnologia em impacto social através da robótica.
+Desenvolver conhecimentos e habilidades em robótica, engenharia e programação, utilizando a tecnologia para solucionar problemas e gerar impacto positivo na sociedade.
 
-# 🎯 Visão
+# 🎯 Nossa Visão
 
-Ser referência nacional em robótica educacional, engenharia competitiva e inovação tecnológica.
+Evoluir continuamente como equipe de robótica, ampliando nossas capacidades técnicas, desenvolvendo soluções inovadoras e contribuindo para o crescimento da robótica educacional.
 
-# 💡 Valores
+# 💡 Nossos Valores
 
 - Trabalho em equipe
-- Excelência técnica
-- Inovação contínua
-- Impacto social
-- Liderança
+- Criatividade e inovação
+- Responsabilidade
+- Aprendizado contínuo
+- Organização
 - Colaboração
-- Ética e profissionalismo
+- Resolução de problemas
+- Compromisso com a tecnologia e a sociedade
 
 ---
 
 # ⚡ Tecnologias & Ferramentas
 
+Utilizamos diferentes tecnologias e ferramentas no desenvolvimento dos nossos projetos de robótica e inovação.
+
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
-![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino)
-![Raspberry Pi](https://img.shields.io/badge/RaspberryPi-A22846?style=for-the-badge&logo=raspberrypi)
-
-![Fusion360](https://img.shields.io/badge/Fusion360-FF6C00?style=for-the-badge)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-CC0000?style=for-the-badge)
-![Onshape](https://img.shields.io/badge/Onshape-1B5FAA?style=for-the-badge)
+![LEGO SPIKE Prime](https://img.shields.io/badge/LEGO-SPIKE%20Prime-FFD500?style=for-the-badge&logo=lego&logoColor=black)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-5-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
+
+### Áreas de desenvolvimento
+
+- 🤖 Programação e controle de robôs
+- ⚙️ Engenharia mecânica e construção
+- 🧠 Sistemas inteligentes e inteligência artificial
+- 📡 Sensores e sistemas de detecção
+- 💻 Desenvolvimento de software
+- 🔬 Pesquisa científica e inovação tecnológica
+- 📷 Visão computacional e reconhecimento de imagens
+- 🚀 Sistemas de locomoção autônoma
 
 ---
 
-# 📊 GitHub Analytics
+# 🏗️ Projetos em Destaque
 
-<div align="center">
+## 🤖 Robô de Competição — FLL
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true"/>
+Desenvolvimento de um robô LEGO SPIKE Prime para participação na FIRST LEGO League.
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true"/>
+Nosso processo envolve planejamento estratégico, construção mecânica, programação, testes e aprimoramento contínuo.
 
-</div>
+### Características do projeto
+
+- Estrutura compacta e modular.
+- Desenvolvimento de mecanismos para diferentes missões.
+- Programação em Python.
+- Controle de motores e movimentação.
+- Testes e registros de desempenho.
+- Estratégia baseada na pontuação e nas características das missões.
+
+### Tecnologias
+
+- LEGO SPIKE Prime
+- Python
+- Engenharia mecânica
+- Programação e controle de movimento
+
+---
+
+## 🌱 Projeto de Inovação — Prevenção de Atropelamentos de Animais
+
+Nosso projeto de inovação da FIRST LEGO League busca desenvolver uma solução tecnológica para reduzir os atropelamentos de animais silvestres em rodovias.
+
+A proposta envolve a identificação de animais próximos à pista e o acionamento de alertas para os motoristas, contribuindo para a segurança viária e a preservação da fauna.
+
+### Solução em desenvolvimento
+
+- Raspberry Pi 5 como plataforma de processamento.
+- Sensores para detecção de animais.
+- Sistema de alerta com LEDs.
+- Pesquisa sobre atropelamentos de animais e seus impactos ambientais.
+- Investigação de áreas com maior incidência de travessias.
+- Desenvolvimento e testes de um protótipo.
+
+Nosso objetivo é transformar conhecimento científico e engenharia em uma solução que possa contribuir para a proteção dos animais e dos motoristas.
+
+---
+
+## 🚀 Projeto Artístico — OBR | Rock: Uma Exploração Espacial
+
+Nosso projeto artístico da **Olimpíada Brasileira de Robótica (OBR)** apresenta uma exploração espacial protagonizada pelo Rock, nosso foguete robótico.
+
+A proposta combina criatividade, engenharia e tecnologia para representar uma missão de exploração espacial, na qual o Rock utiliza inteligência artificial para reconhecer imagens e explorar o ambiente de forma autônoma.
+
+O projeto integra sistemas de processamento, controle eletrônico, sensores e visão computacional, permitindo que o foguete reconheça elementos do ambiente e execute movimentos autônomos.
+
+### Tecnologias e Componentes
+
+- **Raspberry Pi:** processamento de dados e integração dos sistemas de inteligência artificial.
+- **ESP32:** controle e comunicação com os componentes eletrônicos.
+- **Câmera com IA:** reconhecimento de imagens e identificação de elementos do ambiente.
+- **Motores:** movimentação e execução dos deslocamentos do foguete.
+- **Sensores:** coleta de informações do ambiente para auxiliar na navegação.
+
+### Funcionalidades
+
+- Reconhecimento de imagens por meio de inteligência artificial.
+- Identificação de elementos durante a exploração.
+- Sistema de locomoção autônoma.
+- Integração entre processamento, sensores e controle de motores.
+- Representação de uma missão de exploração espacial.
+
+### Nossa Proposta
+
+Com o Rock, exploramos como a inteligência artificial e os sistemas autônomos podem ser aplicados em cenários de exploração espacial.
+
+O desenvolvimento do projeto nos permite aprofundar conhecimentos em programação, eletrônica, visão computacional e engenharia, transformando uma ideia criativa em uma experiência tecnológica.
+
+---
+
+# 🏆 Competições
+
+| Competição | Descrição |
+|---|---|
+| 🤖 OBR | Olimpíada Brasileira de Robótica |
+| 🏆 FLL | FIRST LEGO League |
+
+Participamos dessas competições como parte do nosso desenvolvimento técnico e educacional, buscando aprimorar nossos conhecimentos e compartilhar experiências com outras equipes.
 
 ---
 
@@ -102,160 +167,71 @@ Ser referência nacional em robótica educacional, engenharia competitiva e inov
 
 | Área | Descrição |
 |---|---|
-| 🤖 Programação | Sistemas autônomos, visão computacional e controle |
-| ⚙️ Mecânica | Estruturas competitivas e manufatura |
-| 🧩 CAD | Modelagem 3D e engenharia reversa |
-| 🔌 Eletrônica | PCBs, sensores e integração |
-| 🛰️ Automação | Sistemas inteligentes e telemetria |
-| 📢 Marketing | Branding, mídia e impacto social |
-| 📚 Projetos Sociais | Oficinas STEM e educação tecnológica |
+| 🤖 Programação | Desenvolvimento de códigos e controle de robôs |
+| ⚙️ Engenharia Mecânica | Construção de estruturas e mecanismos |
+| 🧩 Estratégia | Planejamento de missões e otimização de resultados |
+| 🔌 Sistemas Eletrônicos | Utilização de sensores e componentes eletrônicos |
+| 🧠 Inteligência Artificial | Pesquisa e desenvolvimento de sistemas inteligentes |
+| 📷 Visão Computacional | Reconhecimento de imagens e interpretação do ambiente |
+| 🚀 Sistemas Autônomos | Desenvolvimento de sistemas de locomoção e navegação |
+| 🔬 Projeto de Inovação | Pesquisa, desenvolvimento e validação de soluções |
+| 📢 Comunicação | Apresentação de projetos e divulgação científica |
 
 ---
 
-# 🏗️ Projetos em Destaque
+# 🔄 Nosso Processo de Desenvolvimento
 
-## 🤖 Titan-X Competition Robot
+Acreditamos que a evolução de um projeto depende de planejamento, experimentação e melhoria contínua.
 
-Robô modular de competição desenvolvido para desafios FRC.
-
-### Tecnologias
-- Java
-- WPILib
-- Vision Processing
-- CAD
-- CNC
-
----
-
-## 🧠 VisionCore AI
-
-Sistema de visão computacional para rastreamento inteligente.
-
-### Tecnologias
-- Python
-- OpenCV
-- YOLO
-- TensorFlow
-
----
-
-## 📡 RoboTelemetry
-
-Dashboard em tempo real para monitoramento do robô.
-
-### Recursos
-- Telemetria
-- Diagnóstico remoto
-- Logs automáticos
-- Dashboard Web
-
----
-
-# 🏆 Competições
-
-| Ano | Competição | Resultado |
-|---|---|---|
-| 2026 | FRC Regional | 🥇 Finalista |
-| 2025 | FTC National | 🥈 Inspire Award |
-| 2025 | OBR Nacional | 🏅 Destaque Técnico |
-
----
-
-# 📈 Linha do Tempo
-
-```text
-2019 ─ Fundação da Equipe
-2020 ─ Primeiros Projetos STEM
-2021 ─ Entrada na FTC
-2022 ─ Expansão Técnica
-2023 ─ Projetos Sociais
-2024 ─ Participação Nacional
-2025 ─ Internacionalização
-2026 ─ Laboratório Avançado de Robótica
+```mermaid
+flowchart TD
+    A[Identificação do desafio] --> B[Pesquisa e planejamento]
+    B --> C[Desenvolvimento da solução]
+    C --> D[Construção e programação]
+    D --> E[Testes e registros]
+    E --> F[Análise dos resultados]
+    F --> G[Aprimoramentos]
+    G --> D
+    G --> H[Apresentação e competição]
 ```
+
+---
+
+# 📊 Testes e Aprendizado
+
+A evolução dos nossos projetos é acompanhada por testes e registros que nos ajudam a identificar oportunidades de melhoria.
+
+Utilizamos diferentes formas de documentação, como:
+
+- Planilhas de resultados.
+- Fotografias e vídeos.
+- Registros de testes.
+- Comparação entre versões.
+- Análise do desempenho dos mecanismos e da programação.
+
+Esses registros contribuem para o desenvolvimento de soluções mais eficientes e para a compreensão do processo de engenharia.
 
 ---
 
 # 🌍 Impacto Social
 
-- Oficinas gratuitas de robótica
-- Inclusão tecnológica
-- Formação STEM
-- Mentoria para escolas
-- Projetos educacionais
-- Divulgação científica
+Acreditamos que a robótica vai além das competições.
+
+Buscamos desenvolver projetos que estimulem o interesse pela ciência, tecnologia, engenharia e matemática, além de contribuir para a conscientização sobre problemas reais.
+
+Nosso projeto de inovação sobre atropelamentos de animais representa esse compromisso, unindo tecnologia, pesquisa científica e preservação ambiental.
+
+O projeto artístico da OBR também demonstra como a criatividade e a tecnologia podem se unir para explorar novas possibilidades na robótica e na engenharia.
 
 ---
 
-# 🏢 Estrutura Organizacional
+# 🤝 Colaboração
 
-```text
-Capitão Geral
-│
-├── Engenharia Mecânica
-├── Programação
-├── Eletrônica
-├── CAD & Design
-├── Estratégia
-├── Marketing
-└── Projetos Sociais
-```
+A São Rockets valoriza o compartilhamento de conhecimento e a colaboração entre estudantes, equipes, professores e profissionais.
 
----
+Este GitHub é um espaço para documentar nossos projetos e compartilhar conhecimentos relacionados à robótica e à inovação.
 
-# 🔄 Processo de Desenvolvimento
-
-```mermaid
-flowchart LR
-
-A[Ideia] --> B[Protótipo]
-B --> C[CAD]
-C --> D[Simulação]
-D --> E[Manufatura]
-E --> F[Programação]
-F --> G[Testes]
-G --> H[Competição]
-```
-
----
-
-# 🛠️ Como Contribuir
-
-```bash
-# Fork do projeto
-git fork
-
-# Clone
-git clone https://github.com/SEU_TIME/projeto.git
-
-# Nova branch
-git checkout -b feature/nova-feature
-
-# Commit
-git commit -m "feat: nova funcionalidade"
-
-# Push
-git push origin feature/nova-feature
-```
-
----
-
-# 🤝 Parceiros & Patrocinadores
-
-<div align="center">
-
-</div>
-
----
-
-# 👨‍💻 Equipe
-
-| Nome | Área | Função |
-|---|---|---|
-| João Silva | Programação | Capitão |
-| Maria Souza | CAD | Engenharia |
-| Lucas Lima | Eletrônica | Sistemas |
-| Ana Costa | Marketing | Comunicação |
+Se você se interessa por robótica, programação ou engenharia, acompanhe nossos projetos e nossa evolução!
 
 ---
 
@@ -263,9 +239,7 @@ git push origin feature/nova-feature
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com)
-[![YouTube](https://img.shields.io/badge/Youtube-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/)
 
 </div>
 
@@ -273,16 +247,14 @@ git push origin feature/nova-feature
 
 # 📫 Contato
 
-📩 robotics@sesi.org.br
+**Equipe São Rockets — SESI São Roque**
 
-🌎 www.sesi.org.br
+Para contato, parcerias ou colaboração em projetos, utilize nossos canais oficiais.
 
 ---
 
 <div align="center">
 
-## ⚡ "Construindo tecnologia que inspira pessoas."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=120&section=footer"/>
+### 🚀 "Transformando ideias em inovação, um projeto de cada vez."
 
 </div>
