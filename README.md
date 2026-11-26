@@ -55,23 +55,13 @@ Evoluir continuamente como equipe de robótica, ampliando nossas capacidades té
 
 Utilizamos diferentes tecnologias e ferramentas no desenvolvimento dos nossos projetos de robótica e inovação.
 
-\<div align="center">
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-\</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Arduino](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![LEGO](https://img.shields.io/badge/LEGO%20SPIKE%20Prime-FFCF00?style=for-the-badge&logo=lego&logoColor=black)
 
 ### Áreas de desenvolvimento
 
@@ -248,11 +238,9 @@ Se você se interessa por robótica, programação ou engenharia, acompanhe noss
 
 # 🌐 Redes Sociais
 
-\<div align="center">
+Acompanhe a São Rockets no Instagram:
 
-
-
-\</div>
+[**Instagram — @sao.rockets**](https://www.instagram.com/sao.rockets?bqrl=djU5dnQ0Mm84ZTJi)
 
 ---
 
