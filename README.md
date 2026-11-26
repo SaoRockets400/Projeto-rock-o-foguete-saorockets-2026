@@ -1,4 +1,6 @@
- <div align="center">
+
+
+<div align="center">
 
 # 🚀 SÃO ROCKETS
 
@@ -19,6 +21,7 @@ Participamos de competições que desafiam nossas habilidades de criação, reso
 Nossa trajetória é construída por meio de aprendizado contínuo, experimentação e colaboração, buscando transformar ideias em projetos que gerem conhecimento e impacto positivo.
 
 Participamos de duas importantes competições de robótica:
+
 
 - 🤖 **OBR — Olimpíada Brasileira de Robótica**
 - 🏆 **FLL — FIRST LEGO League**
@@ -52,15 +55,23 @@ Evoluir continuamente como equipe de robótica, ampliando nossas capacidades té
 
 Utilizamos diferentes tecnologias e ferramentas no desenvolvimento dos nossos projetos de robótica e inovação.
 
-<div align="center">
+\<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LEGO SPIKE Prime](https://img.shields.io/badge/LEGO-SPIKE%20Prime-FFD500?style=for-the-badge&logo=lego&logoColor=black)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-5-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+\</div>
 
 ### Áreas de desenvolvimento
 
@@ -154,10 +165,10 @@ O desenvolvimento do projeto nos permite aprofundar conhecimentos em programaç�
 
 # 🏆 Competições
 
-| Competição | Descrição |
-|---|---|
-| 🤖 OBR | Olimpíada Brasileira de Robótica |
-| 🏆 FLL | FIRST LEGO League |
+| Competição | Descrição                        |
+| ---------- | -------------------------------- |
+| 🤖 OBR     | Olimpíada Brasileira de Robótica |
+| 🏆 FLL     | FIRST LEGO League                |
 
 Participamos dessas competições como parte do nosso desenvolvimento técnico e educacional, buscando aprimorar nossos conhecimentos e compartilhar experiências com outras equipes.
 
@@ -165,17 +176,17 @@ Participamos dessas competições como parte do nosso desenvolvimento técnico e
 
 # 🧠 Áreas Técnicas
 
-| Área | Descrição |
-|---|---|
-| 🤖 Programação | Desenvolvimento de códigos e controle de robôs |
-| ⚙️ Engenharia Mecânica | Construção de estruturas e mecanismos |
-| 🧩 Estratégia | Planejamento de missões e otimização de resultados |
-| 🔌 Sistemas Eletrônicos | Utilização de sensores e componentes eletrônicos |
-| 🧠 Inteligência Artificial | Pesquisa e desenvolvimento de sistemas inteligentes |
-| 📷 Visão Computacional | Reconhecimento de imagens e interpretação do ambiente |
-| 🚀 Sistemas Autônomos | Desenvolvimento de sistemas de locomoção e navegação |
-| 🔬 Projeto de Inovação | Pesquisa, desenvolvimento e validação de soluções |
-| 📢 Comunicação | Apresentação de projetos e divulgação científica |
+| Área                       | Descrição                                                                    |
+| -------------------------- | ---------------------------------------------------------------------------- |
+| 🤖 Programação             | Desenvolvimento de códigos e controle de robôs utilizando Python, Java e C++ |
+| ⚙️ Engenharia Mecânica     | Construção de estruturas e mecanismos                                        |
+| 🧩 Estratégia              | Planejamento de missões e otimização de resultados                           |
+| 🔌 Sistemas Eletrônicos    | Utilização de sensores e componentes eletrônicos                             |
+| 🧠 Inteligência Artificial | Pesquisa e desenvolvimento de sistemas inteligentes                          |
+| 📷 Visão Computacional     | Reconhecimento de imagens e interpretação do ambiente                        |
+| 🚀 Sistemas Autônomos      | Desenvolvimento de sistemas de locomoção e navegação                         |
+| 🔬 Projeto de Inovação     | Pesquisa, desenvolvimento e validação de soluções                            |
+| 📢 Comunicação             | Apresentação de projetos e divulgação científica                             |
 
 ---
 
@@ -183,7 +194,7 @@ Participamos dessas competições como parte do nosso desenvolvimento técnico e
 
 Acreditamos que a evolução de um projeto depende de planejamento, experimentação e melhoria contínua.
 
-```mermaid
+```
 flowchart TD
     A[Identificação do desafio] --> B[Pesquisa e planejamento]
     B --> C[Desenvolvimento da solução]
@@ -237,11 +248,11 @@ Se você se interessa por robótica, programação ou engenharia, acompanhe noss
 
 # 🌐 Redes Sociais
 
-<div align="center">
+\<div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/)
 
-</div>
+
+\</div>
 
 ---
 
@@ -253,8 +264,9 @@ Para contato, parcerias ou colaboração em projetos, utilize nossos canais ofic
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### 🚀 "Transformando ideias em inovação, um projeto de cada vez."
 
-</div>
+\</div>
+
