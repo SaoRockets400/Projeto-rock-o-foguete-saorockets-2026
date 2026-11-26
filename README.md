@@ -252,9 +252,9 @@ Para contato, parcerias ou colaboração em projetos, utilize nossos canais ofic
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 🚀 "Transformando ideias em inovação, um projeto de cada vez."
 
-\</div>
+</div>
 
